@@ -10,3 +10,6 @@ node_modules/
 **/herdr.d.ts
 **/jsconfig.json
 /dist/
+
+# llm-wiki init generated workspace files
+.gjc/
